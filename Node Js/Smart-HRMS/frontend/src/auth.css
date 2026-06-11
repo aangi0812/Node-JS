@@ -1,0 +1,54 @@
+/* Auth page shared styles */
+@import './styles/variables.css';
+
+.glass-field {
+  background-color: var(--glass-bg) !important;
+  color: var(--text-on-dark) !important;
+  border: 1px solid var(--glass-border);
+  border-radius: 2.5px;
+}
+
+.glass-field::placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+  opacity: 1 !important;
+}
+
+.glass-field:-webkit-autofill,
+.glass-field:-webkit-autofill:hover,
+.glass-field:-webkit-autofill:focus,
+.glass-field:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--autofill-glass) inset !important;
+  -webkit-text-fill-color: var(--text-on-dark) !important;
+  caret-color: var(--text-on-dark) !important;
+  border-radius: 10px;
+}
+
+.glass-field:hover {
+  border-color: var(--glass-hover);
+}
+
+.glass-field:focus {
+  border-color: var(--glass-focus);
+}
+
+.auth-label {
+  color: var(--label-on-dark) !important;
+  font-weight: 600;
+}
+
+.auth-icon {
+  color: var(--icon-on-dark);
+}
+
+.btn-auth {
+  background: linear-gradient(90deg, var(--primary-color) 0%, var(--primary-light) 100%);
+  color: #fff;
+  font-weight: 700;
+  text-transform: none;
+  border-radius: 3px;
+  box-shadow: 0 12px 35px rgba(37, 99, 235, 0.25);
+}
+
+.btn-auth:hover {
+  background: linear-gradient(90deg, var(--primary-dark) 0%, #0284c7 100%);
+}

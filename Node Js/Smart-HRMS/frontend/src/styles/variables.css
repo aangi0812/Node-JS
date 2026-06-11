@@ -1,0 +1,24 @@
+:root {
+  /* Main Theme Colors */
+  --bg: #f5f8fc;
+  --surface: #ffffff;
+  --primary: #5a9bd4;
+  --primary-dark: #3d7bb8;
+  --text: #15232d;
+  --muted: #647889;
+  --border: #e4edf6;
+  --shadow: 0 20px 45px rgba(21, 35, 45, 0.08);
+
+  /* Auth/Gradient Theme Colors */
+  --primary-color: #2563eb;
+  --primary-dark-gradient: #1d4ed8;
+  --primary-light: #0ea5e9;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(147, 197, 253, 0.28);
+  --glass-focus: rgba(59, 130, 246, 0.85);
+  --glass-hover: rgba(147, 197, 253, 0.45);
+  --text-on-dark: rgba(255, 255, 255, 0.92);
+  --label-on-dark: rgba(255, 255, 255, 0.82);
+  --icon-on-dark: rgba(147, 197, 253, 0.9);
+  --autofill-glass: rgba(255, 255, 255, 0.08);
+}

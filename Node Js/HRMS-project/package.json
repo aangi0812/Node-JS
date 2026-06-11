@@ -1,0 +1,12 @@
+{
+  "name": "hrms-project",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "install-all": "npm install --workspaces",
+    "dev": "npx concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

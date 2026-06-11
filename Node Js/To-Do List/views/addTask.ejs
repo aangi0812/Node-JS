@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Task List</title>
+     <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+     <%- include('navbar') %> 
+    
+   
+    <div class="container">
+        <h2>Add New Task </h2>
+        <form class="todo-form" action="/add" method="POST">
+            <input class="input" type="text" name="task" placeholder="Enter a task" required>
+            <br><br>
+            <textarea class="textarea" name="description" placeholder="Enter task description" required></textarea>
+            <br><br>
+            <button class="button" type="submit">Add Task</button>
+        </form>
+    </div>
+</body>
+</html>

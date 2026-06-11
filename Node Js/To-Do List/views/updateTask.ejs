@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Task List</title>
+     <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+     <%- include('navbar') %> 
+    
+    <div class="container">
+        <h2>Update New Task </h2>
+        <form class="todo-form" action="/update/<%= task._id %>" method="POST">
+            <input class="input" type="text" name="task" placeholder="Enter a task" value="<%= task.task %>" required>
+            <br><br>
+            <textarea class="textarea" name="description" placeholder="Enter task description" required><%= task.description %></textarea>
+            <br><br>
+            <button class="button" type="submit">Update Task</button>
+        </form>
+    </div>
+    
+</body>
+</html>
